@@ -1,0 +1,16 @@
+{
+  "reminders": [],
+  "medicines": [],
+  "emergency_contacts": [],
+  "interaction_history": [
+    {
+      "command": "what is the weather",
+      "timestamp": "2026-01-31T06:49:01.003162"
+    },
+    {
+      "command": "exit",
+      "timestamp": "2026-01-31T06:49:05.450287"
+    }
+  ],
+  "hesitation_analysis": []
+}

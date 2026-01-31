@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElderEase | Your Personal Voice Assistant</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ionicons for beautiful icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <ion-icon name="heart-circle"></ion-icon>
+                <span>ElderEase</span>
+            </div>
+            <div class="status-badge" id="connectionStatus">
+                <div class="dot"></div>
+                <span>Ready</span>
+            </div>
+        </header>
+
+        <!-- Main Content (Conversation Area) -->
+        <main id="conversationArea">
+            <div class="welcome-message">
+                <h1>Hello, I am ElderEase.</h1>
+                <p>I'm here to help you with time, reminders, and medicines.</p>
+                <div class="tip-card">
+                    <ion-icon name="bulb-outline"></ion-icon>
+                    <p>Try saying: "What time is it?" or "Set a reminder"</p>
+                </div>
+            </div>
+            <!-- Dynamic conversation bubbles will be added here -->
+        </main>
+
+        <!-- Controls Area -->
+        <div class="controls-container">
+            <div class="visualizer-container" id="visualizer">
+                <!-- Visualizer bars -->
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+
+            <button id="micButton" class="mic-button" aria-label="Tap to speak">
+                <div class="mic-icon-wrapper">
+                    <ion-icon name="mic"></ion-icon>
+                </div>
+                <div class="ripple"></div>
+            </button>
+
+            <p id="statusText" class="status-text">Tap the microphone to speak</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
